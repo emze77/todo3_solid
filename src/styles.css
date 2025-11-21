@@ -1,0 +1,56 @@
+@import url(projects/projects__styles.css);
+@import url(tasks/tasks__styles.css);
+
+:root {
+  --font-sans: Inter, Roboto, "Helvetica Neue", "Arial Nova", "Nimbus Sans",
+    Arial, sans-serif;
+  font-weight: normal;
+
+  font-family: var(--font-sans);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  grid-template-rows: 1fr 4fr;
+  padding: 20px 40px;
+  gap: 15px;
+}
+
+.header {
+  grid-column-start: 1;
+  grid-column-end: 3;
+font-family: Monsieur La Doulaise;
+  font-size: 40px;
+}
+
+.lists {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  border: 2px solid lightgrey;
+  background-color: white;
+  box-shadow: 5px 5px 5px grey;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.list-item {
+  margin: 15px 0;
+  padding: 5px;
+  border: 3px solid lightgrey;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px grey;
+}
+
+.tasks {
+  max-width: 600px;
+}
+
+.tasks__list-item {
+  display: flex;
+  justify-content: space-between;
+}
